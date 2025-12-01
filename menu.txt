@@ -1,0 +1,7 @@
+1 pasta 110.00
+2 pizza 199.00
+3 burger 69.00
+4 eggroll 50.00
+5 doubleeggroll 60.00
+6 maggiecheese 59.00
+7 icecream 40.00

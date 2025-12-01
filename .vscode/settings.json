@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "billing.h": "c",
+        "menu.h": "c",
+        "order.h": "c"
+    }
+}
